@@ -27,7 +27,7 @@ export function HomeView({ locale }: { locale: Locale }) {
     '@type': 'SoftwareApplication',
     name: 'Alice',
     applicationCategory: 'FinanceApplication',
-    operatingSystem: 'Web, macOS, Windows, Linux',
+    operatingSystem: 'Web, macOS, Windows, Linux, Android',
     url: SITE_URL,
     description: t.appSchemaDescription,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },

@@ -73,6 +73,7 @@ export type CommonCopy = {
     ios: string;
     android: string;
     iosTestFlight: string;
+    androidPlay: string;
     androidApk: string;
     release: string;
   };
@@ -179,7 +180,8 @@ const en: CommonCopy = {
     ios: 'iOS',
     android: 'Android',
     iosTestFlight: 'iPhone / iPad · TestFlight beta',
-    androidApk: 'Android · APK beta',
+    androidPlay: 'Android · Google Play',
+    androidApk: 'APK',
     release: 'Release & checksum',
   },
   downloadNotice: {
@@ -199,7 +201,7 @@ const en: CommonCopy = {
     android: {
       title: 'Android will warn you before installing',
       screen: '“For your security, your phone is not allowed to install unknown apps from this source.”',
-      why: 'Alice is not on the Play Store yet, so you are installing the file directly. Android asks for permission the first time any app does that.',
+      why: 'You are installing this file directly, outside Google Play. Android asks for permission the first time any app does that.',
       steps: [
         'Open the downloaded file.',
         'When Android asks, allow installs from your browser or file manager.',
@@ -301,7 +303,8 @@ const fr: CommonCopy = {
     ios: 'iOS',
     android: 'Android',
     iosTestFlight: 'iPhone / iPad · Bêta TestFlight',
-    androidApk: 'Android · APK bêta',
+    androidPlay: 'Android · Google Play',
+    androidApk: 'APK',
     release: 'Version et somme de contrôle',
   },
   downloadNotice: {
@@ -321,7 +324,7 @@ const fr: CommonCopy = {
     android: {
       title: 'Android vous avertira avant l’installation',
       screen: '« Pour votre sécurité, votre téléphone n’est pas autorisé à installer des applications inconnues provenant de cette source. »',
-      why: 'Alice n’est pas encore sur le Play Store : vous installez donc le fichier directement. Android demande une autorisation la première fois qu’une application le fait.',
+      why: 'Vous installez ce fichier directement, hors de Google Play. Android demande une autorisation la première fois qu’une application le fait.',
       steps: [
         'Ouvrez le fichier téléchargé.',
         'Quand Android le demande, autorisez les installations depuis votre navigateur ou votre gestionnaire de fichiers.',
