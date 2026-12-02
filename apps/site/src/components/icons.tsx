@@ -50,6 +50,11 @@ export function DownloadIcon({ size = 20 }: { size?: number }) {
   return <PixelGlyph size={size} path="M9 2h2v6H9zM5 8h10v2H5zM7 10h6v2H7zM9 12h2v2H9zM3 14h2v2H3zM15 14h2v2H15zM3 16h14v2H3z" />;
 }
 
+// A page with a folded corner: a file fetched by hand, like the APK.
+export function FileIcon({ size = 20 }: { size?: number }) {
+  return <PixelGlyph size={size} path="M3 1h10v2h2v2h2v14H3zm2 2v14h10V7h-4V3z" />;
+}
+
 export function ChevronDownIcon({ size = 20 }: { size?: number }) {
   return <PixelGlyph size={size} path="M3 6h2v2h2v2h2v2h2v-2h2V8h2V6h2v3h-2v2h-2v2h-2v2H9v-2H7v-2H5V9H3z" />;
 }

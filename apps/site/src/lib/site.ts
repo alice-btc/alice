@@ -43,6 +43,9 @@ export const IOS_TESTFLIGHT_URL = 'https://testflight.apple.com/join/SgUry7w6';
 const COMPANION_ANDROID_VERSION = '0.2.10';
 export const COMPANION_ANDROID_APK_URL: string | undefined = `${SOURCE_URL}/releases/download/v${COMPANION_ANDROID_VERSION}/Alice_${COMPANION_ANDROID_VERSION}_android.apk`;
 export const COMPANION_ANDROID_RELEASE_URL: string | undefined = `${SOURCE_URL}/releases/tag/v${COMPANION_ANDROID_VERSION}`;
+// The Google Play listing. An install from it updates through the store, and
+// the APK above cannot be installed over it.
+export const ANDROID_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.alicebitcoin.app';
 
 // Shown under "Alice Wallet" in the download menu. The wallet is a beta that
 // holds real bitcoin on mainnet, and the person choosing a download is the

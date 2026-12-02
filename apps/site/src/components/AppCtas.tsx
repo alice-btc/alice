@@ -5,6 +5,7 @@ import { DownloadNotice, type DownloadPlatform } from '@/components/DownloadNoti
 import {
   COMPANION_ANDROID_APK_URL,
   COMPANION_ANDROID_RELEASE_URL,
+  ANDROID_PLAY_URL,
   IOS_TESTFLIGHT_URL,
   APP_URL,
   DESKTOP_LINUX_APPIMAGE_URL,
@@ -16,6 +17,7 @@ import {
 import {
   GlobeIcon,
   DownloadIcon,
+  FileIcon,
   AppleGlyph,
   AndroidGlyph,
   WindowsGlyph,
@@ -65,8 +67,9 @@ export function appPlatformItems(copy: CtaCopy): PlatformItem[] {
     { icon: <LinuxGlyph size={18} />, label: copy.linuxAppImage, href: DESKTOP_LINUX_APPIMAGE_URL, platform: 'desktop-linux' },
     { icon: <LinuxGlyph size={18} />, label: copy.linuxDebian, href: DESKTOP_LINUX_DEB_URL, platform: 'desktop-linux' },
     { icon: <AppleGlyph size={18} />, label: copy.iosTestFlight, href: IOS_TESTFLIGHT_URL, platform: 'ios' },
+    { icon: <AndroidGlyph size={18} />, label: copy.androidPlay, href: ANDROID_PLAY_URL, platform: 'android' },
     {
-      icon: <AndroidGlyph size={18} />,
+      icon: <FileIcon size={18} />,
       label: copy.androidApk,
       href: COMPANION_ANDROID_RELEASE_URL ? COMPANION_ANDROID_APK_URL : undefined,
       notice: 'android',
