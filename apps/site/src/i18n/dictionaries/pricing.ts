@@ -32,7 +32,7 @@ const en: PricingCopy = {
   eyebrow: 'Pricing',
   title: 'One AI on your device, free. One in the cloud, priced plainly.',
   lead: 'Alice answers on your device for free, without limits, forever. A plan buys exactly one thing: capacity on the larger Private Cloud model, end-to-end encrypted, for the questions your device cannot carry alone.',
-  status: 'Alice is in beta, on mainnet. Plans are on sale in the app, paid in bitcoin.',
+  status: 'Alice is in beta, on mainnet. Plans are sold at app.alicebtc.com and paid in bitcoin. The iPhone app does not sell them.',
   plans: {
     loading: 'Priced in sats at today’s rate',
     unavailable: 'Satoshi quote unavailable',
@@ -100,7 +100,7 @@ const fr: PricingCopy = {
   eyebrow: 'Tarifs',
   title: 'Une IA sur votre appareil, gratuite. Une autre dans le cloud, à un prix clair.',
   lead: 'Alice répond sur votre appareil gratuitement, sans limite, pour toujours. Un forfait achète une seule chose : de la capacité sur le modèle Private Cloud plus grand, chiffré de bout en bout, pour les questions que votre appareil ne peut pas porter seul.',
-  status: 'Alice est en bêta sur le mainnet. Les forfaits sont en vente dans l’app, payés en bitcoin.',
+  status: 'Alice est en bêta sur le mainnet. Les forfaits sont vendus sur app.alicebtc.com et payés en bitcoin. L’app iPhone ne les vend pas.',
   plans: {
     loading: 'Prix en sats au taux du jour',
     unavailable: 'Prix en satoshis indisponible',
